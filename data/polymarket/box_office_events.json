@@ -1,0 +1,3142 @@
+{
+  "exported_at": "2026-01-12T10:21:12.465289",
+  "total_events": 149,
+  "by_type": {
+    "opening_weekend": 147,
+    "total_domestic": 1,
+    "worldwide": 1
+  },
+  "events": [
+    {
+      "slug": "the-smashing-machine-opening-weekend-box-office",
+      "title": "\"The Smashing Machine\" Opening Weekend Box Office",
+      "movie_title": "The Smashing Machine",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-23T19:29:19.188093Z",
+      "end_date": "2025-10-06T12:00:00Z",
+      "resolution_date": "2025-10-06T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 112151.143727
+    },
+    {
+      "slug": "the-strangers-chapter-2-opening-weekend-box-office",
+      "title": "\"The Strangers: Chapter 2\" Opening Weekend Box Office",
+      "movie_title": "The Strangers: Chapter 2",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-23T19:29:19.178122Z",
+      "end_date": "2025-09-29T12:00:00Z",
+      "resolution_date": "2025-09-29T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 40182.593314
+    },
+    {
+      "slug": "gabbys-dollhouse-the-movie-opening-weekend-box-office-319",
+      "title": "\"Gabby's Dollhouse: The Movie\" Opening Weekend Box Office (Lower Strikes)",
+      "movie_title": "Gabby's Dollhouse: The Movie",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-23T19:29:17.422392Z",
+      "end_date": "2025-09-29T12:00:00Z",
+      "resolution_date": "2025-09-29T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 57655.768917
+    },
+    {
+      "slug": "one-battle-after-another-opening-weekend-box-office-225",
+      "title": "\"One Battle After Another\" Opening Weekend Box Office (Lower Strikes)",
+      "movie_title": "One Battle After Another",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-23T19:29:17.404392Z",
+      "end_date": "2025-09-29T12:00:00Z",
+      "resolution_date": "2025-09-29T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 38014.030483
+    },
+    {
+      "slug": "the-official-release-party-of-a-showgirl-opening-weekend-box-office",
+      "title": "\"The Official Release Party of a Showgirl\" Opening Weekend Box Office",
+      "movie_title": "The Official Release Party of a Showgirl",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-22T17:31:54.647693Z",
+      "end_date": "2025-10-06T12:00:00Z",
+      "resolution_date": "2025-10-06T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 355323.270123
+    },
+    {
+      "slug": "gabbys-dollhouse-the-movie-opening-weekend-box-office",
+      "title": "\"Gabby's Dollhouse: The Movie\" Opening Weekend Box Office",
+      "movie_title": "Gabby's Dollhouse: The Movie",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-16T18:23:27.841645Z",
+      "end_date": "2025-09-29T12:00:00Z",
+      "resolution_date": "2025-09-29T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 220012.803394
+    },
+    {
+      "slug": "gabbys-dollhouse-the-movie-grosses-higher-than-one-battle-after-another-opening-weekend",
+      "title": "\"Gabby’s Dollhouse\" grosses higher than \"One Battle After Another\" opening weekend?",
+      "movie_title": "Gabby’s Dollhouse",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-16T18:07:01.786376Z",
+      "end_date": "2025-09-29T00:00:00Z",
+      "resolution_date": "2025-09-29T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 43296.451352
+    },
+    {
+      "slug": "one-battle-after-another-opening-weekend-box-office",
+      "title": "\"One Battle After Another\" Opening Weekend Box Office",
+      "movie_title": "One Battle After Another",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-16T18:06:59.227137Z",
+      "end_date": "2025-09-29T12:00:00Z",
+      "resolution_date": "2025-09-29T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 127408.689885
+    },
+    {
+      "slug": "the-senior-opening-weekend-box-office",
+      "title": "\"The Senior\" Opening Weekend Box Office",
+      "movie_title": "The Senior",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-16T16:38:03.478229Z",
+      "end_date": "2025-09-22T12:00:00Z",
+      "resolution_date": "2025-09-22T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 80631.64298
+    },
+    {
+      "slug": "a-big-bold-beautiful-journey-opening-weekend-box-office",
+      "title": "\"A Big Bold Beautiful Journey\" Opening Weekend Box Office",
+      "movie_title": "A Big Bold Beautiful Journey",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-16T16:21:59.271076Z",
+      "end_date": "2025-09-22T12:00:00Z",
+      "resolution_date": "2025-09-22T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 175917.293738
+    },
+    {
+      "slug": "him-opening-weekend-box-office",
+      "title": "\"Him\" Opening Weekend Box Office",
+      "movie_title": "Him",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-16T16:21:59.17835Z",
+      "end_date": "2025-09-22T12:00:00Z",
+      "resolution_date": "2025-09-22T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 65257.104616
+    },
+    {
+      "slug": "downton-abbey-opening-weekend-box-office",
+      "title": "\"Downton Abbey\" Opening Weekend Box Office",
+      "movie_title": "Downton Abbey",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-09T18:35:07.217834Z",
+      "end_date": "2025-09-15T00:00:00Z",
+      "resolution_date": "2025-09-15T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 87384.860723
+    },
+    {
+      "slug": "the-long-walk-opening-weekend-box-office",
+      "title": "\"The Long Walk\" Opening Weekend Box Office",
+      "movie_title": "The Long Walk",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-09T17:30:32.293106Z",
+      "end_date": "2025-09-15T00:00:00Z",
+      "resolution_date": "2025-09-15T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 108136.746637
+    },
+    {
+      "slug": "demon-slayer-opening-weekend-box-office-432",
+      "title": "\"Demon Slayer\" Opening Weekend Box Office",
+      "movie_title": "Demon Slayer",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-08T20:21:20.391123Z",
+      "end_date": "2025-09-15T00:00:00Z",
+      "resolution_date": "2025-09-15T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 420136.479589
+    },
+    {
+      "slug": "the-conjuring-last-rites-opening-weekend-box-office-higher-strikes",
+      "title": "\"The Conjuring: Last Rites\" Opening Weekend Box Office (Higher Strikes)",
+      "movie_title": "The Conjuring: Last Rites",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-05T17:17:05.220343Z",
+      "end_date": "2025-09-08T00:00:00Z",
+      "resolution_date": "2025-09-08T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 291675.270083
+    },
+    {
+      "slug": "hamilton-opening-weekend-box-office",
+      "title": "\"Hamilton\" Opening Weekend Box Office",
+      "movie_title": "Hamilton",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-03T23:13:18.466555Z",
+      "end_date": "2025-09-08T00:00:00Z",
+      "resolution_date": "2025-09-08T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 105170.905957
+    },
+    {
+      "slug": "demon-slayer-grosses-higher-than-the-conjuring-opening-weekend",
+      "title": "\"Demon Slayer\" grosses higher than \"The Conjuring\" opening weekend?",
+      "movie_title": "Demon Slayer",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-02T21:57:00.24354Z",
+      "end_date": "2025-09-15T00:00:00Z",
+      "resolution_date": "2025-09-15T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 613052.686974
+    },
+    {
+      "slug": "the-conjuring-last-rites-opening-weekend-box-office",
+      "title": "\"The Conjuring: Last Rites\" Opening Weekend Box Office",
+      "movie_title": "The Conjuring: Last Rites",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-09-02T20:05:24.07704Z",
+      "end_date": "2025-09-08T00:00:00Z",
+      "resolution_date": "2025-09-08T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 1315062.996406
+    },
+    {
+      "slug": "the-roses-opening-weekend-box-office",
+      "title": "\"The Roses\" Opening Weekend Box Office",
+      "movie_title": "The Roses",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-08-26T19:51:11.169643Z",
+      "end_date": "2025-09-01T00:00:00Z",
+      "resolution_date": "2025-09-01T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 110866.294349
+    },
+    {
+      "slug": "caught-stealing-opening-weekend-box-office",
+      "title": "\"Caught Stealing\" Opening Weekend Box Office",
+      "movie_title": "Caught Stealing",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-08-26T19:51:06.632734Z",
+      "end_date": "2025-09-01T00:00:00Z",
+      "resolution_date": "2025-09-01T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 157330.001119
+    },
+    {
+      "slug": "honey-dont-opening-weekend-box-office",
+      "title": "\"Honey Don't\" Opening Weekend Box Office",
+      "movie_title": "Honey Don't",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-08-19T18:39:11.746086Z",
+      "end_date": "2025-08-25T00:00:00Z",
+      "resolution_date": "2025-08-25T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 282331.343996
+    },
+    {
+      "slug": "which-movie-has-third-biggest-opening-weekend-in-2025",
+      "title": "Which movie has third biggest opening weekend in 2025?",
+      "movie_title": "Which movie has third biggest",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-08-18T20:24:38.875035Z",
+      "end_date": "2025-12-31T00:00:00Z",
+      "resolution_date": "2025-12-31T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 519444.712716
+    },
+    {
+      "slug": "which-movie-has-second-biggest-opening-weekend-in-2025",
+      "title": "Which movie has second biggest opening weekend in 2025?",
+      "movie_title": "Which movie has second biggest",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-08-18T20:24:38.867585Z",
+      "end_date": "2025-12-31T00:00:00Z",
+      "resolution_date": "2025-12-31T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 618356.571524
+    },
+    {
+      "slug": "nobody-2-opening-weekend-box-office-lower-strikes",
+      "title": "\"Nobody 2\" Opening Weekend Box Office (lower strikes)",
+      "movie_title": "Nobody 2",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-08-15T19:35:52.282577Z",
+      "end_date": "2025-08-18T00:00:00Z",
+      "resolution_date": "2025-08-18T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 132624.116322
+    },
+    {
+      "slug": "americana-opening-weekend-box-office",
+      "title": "\"Americana\" Opening Weekend Box Office",
+      "movie_title": "Americana",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-08-12T17:20:17.683726Z",
+      "end_date": "2025-08-25T00:00:00Z",
+      "resolution_date": "2025-08-25T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 155214.059557
+    },
+    {
+      "slug": "nobody-2-opening-weekend-box-office",
+      "title": "\"Nobody 2\" Opening Weekend Box Office",
+      "movie_title": "Nobody 2",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-08-12T17:20:17.680968Z",
+      "end_date": "2025-08-18T00:00:00Z",
+      "resolution_date": "2025-08-18T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 294075.28114
+    },
+    {
+      "slug": "weapons-opening-weekend-box-office",
+      "title": "\"Weapons\" Opening Weekend Box Office",
+      "movie_title": "Weapons",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-08-05T21:17:27.96319Z",
+      "end_date": "2025-08-16T00:00:00Z",
+      "resolution_date": "2025-08-16T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 543144.080934
+    },
+    {
+      "slug": "freakier-friday-opening-weekend-box-office-984",
+      "title": "\"Freakier Friday\" Opening Weekend Box Office",
+      "movie_title": "Freakier Friday",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-08-05T21:17:27.959403Z",
+      "end_date": "2025-08-16T00:00:00Z",
+      "resolution_date": "2025-08-16T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 561712.36527
+    },
+    {
+      "slug": "the-naked-gun-opening-weekend-box-office-665",
+      "title": "\"The Naked Gun\" Opening Weekend Box Office",
+      "movie_title": "The Naked Gun",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-07-29T20:58:00.592039Z",
+      "end_date": "2025-08-04T16:00:00Z",
+      "resolution_date": "2025-08-04T16:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 353987.865344
+    },
+    {
+      "slug": "the-bad-guys-2-opening-weekend-box-office-685",
+      "title": "\"The Bad Guys 2\" Opening Weekend Box Office",
+      "movie_title": "The Bad Guys 2",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-07-29T20:58:00.589398Z",
+      "end_date": "2025-08-04T16:00:00Z",
+      "resolution_date": "2025-08-04T16:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 221924.258631
+    },
+    {
+      "slug": "fantastic-four-the-first-steps-opening-weekend-box-office",
+      "title": "\"Fantastic Four: The First Steps\" Opening Weekend Box Office",
+      "movie_title": "Fantastic Four: The First Steps",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-07-21T20:49:52.564014Z",
+      "end_date": "2025-07-28T00:00:00Z",
+      "resolution_date": "2025-07-28T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 1722438.705204
+    },
+    {
+      "slug": "smurfs-opening-weekend-box-office",
+      "title": "\"Smurfs\" Opening Weekend Box Office",
+      "movie_title": "Smurfs",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-07-16T18:13:30.708837Z",
+      "end_date": "2025-07-28T00:00:00Z",
+      "resolution_date": "2025-07-28T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 221320.650035
+    },
+    {
+      "slug": "eddington-opening-weekend-box-office",
+      "title": "\"Eddington\" Opening Weekend Box Office",
+      "movie_title": "Eddington",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-07-16T18:13:30.707071Z",
+      "end_date": "2025-07-21T00:00:00Z",
+      "resolution_date": "2025-07-21T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 113828.152268
+    },
+    {
+      "slug": "i-know-what-you-did-last-summer-opening-weekend-box-office",
+      "title": "\"I Know What You Did Last Summer\" Opening Weekend Box Office",
+      "movie_title": "I Know What You Did Last Summer",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-07-16T18:13:30.705109Z",
+      "end_date": "2025-07-21T00:00:00Z",
+      "resolution_date": "2025-07-21T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 132650.816321
+    },
+    {
+      "slug": "superman-opening-weekend-box-office",
+      "title": "\"Superman\" Opening Weekend Box Office",
+      "movie_title": "Superman",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-07-07T21:39:19.283162Z",
+      "end_date": "2025-07-14T00:00:00Z",
+      "resolution_date": "2025-07-14T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 2163806.973944
+    },
+    {
+      "slug": "jurassic-world-rebirth-5-day-opening-weekend-box-office",
+      "title": "\"Jurassic World Rebirth\" 5-day Opening Weekend Box Office",
+      "movie_title": "Jurassic World Rebirth\" 5-day",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-07-01T16:04:33.981259Z",
+      "end_date": "2025-07-07T00:00:00Z",
+      "resolution_date": "2025-07-07T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 718065.110038
+    },
+    {
+      "slug": "m3gan-2pt0-opening-weekend-box-office",
+      "title": "\"M3GAN 2.0\" Opening Weekend Box Office",
+      "movie_title": "M3GAN 2.0",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-06-25T00:46:26.130764Z",
+      "end_date": "2025-06-30T00:00:00Z",
+      "resolution_date": "2025-06-30T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 311272.810168
+    },
+    {
+      "slug": "f1-opening-weekend-box-office",
+      "title": "\"F1\" Opening Weekend Box Office",
+      "movie_title": "F1",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-06-25T00:44:38.697335Z",
+      "end_date": "2025-06-30T00:00:00Z",
+      "resolution_date": "2025-06-30T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 596393.825308
+    },
+    {
+      "slug": "28-years-later-opening-weekend-box-office",
+      "title": "\"28 Years Later\" Opening Weekend Box Office",
+      "movie_title": "28 Years Later",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-06-17T16:04:22.996469Z",
+      "end_date": "2025-06-23T00:00:00Z",
+      "resolution_date": "2025-06-23T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 566167.052634
+    },
+    {
+      "slug": "elio-opening-weekend-box-office",
+      "title": "\"Elio\" Opening Weekend Box Office",
+      "movie_title": "Elio",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-06-17T16:04:22.501397Z",
+      "end_date": "2025-06-23T00:00:00Z",
+      "resolution_date": "2025-06-23T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 283164.170414
+    },
+    {
+      "slug": "how-to-train-your-dragon-opening-weekend-box-office",
+      "title": "\"How to Train Your Dragon\" Opening Weekend Box Office",
+      "movie_title": "How to Train Your Dragon",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-06-09T22:44:22.038123Z",
+      "end_date": "2025-06-16T00:00:00Z",
+      "resolution_date": "2025-06-16T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 1084687.201085
+    },
+    {
+      "slug": "materialists-opening-weekend-box-office",
+      "title": "\"Materialists\" Opening Weekend Box Office",
+      "movie_title": "Materialists",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-06-09T22:44:20.351071Z",
+      "end_date": "2025-06-16T00:00:00Z",
+      "resolution_date": "2025-06-16T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 485724.773084
+    },
+    {
+      "slug": "will-jins-dont-say-you-love-me-break-top-5-on-billboard-global-top-200-next-week",
+      "title": "Will Jin's \"Don't Say You Love Me\" break top 5 on Billboard Global top 200 next week?",
+      "movie_title": "Jin's \"Don't Say You Love Me\" break top 5 on Billboard Global top 200 next week",
+      "market_type": "worldwide",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-06-03T18:02:28.278098Z",
+      "end_date": "2025-06-10T00:00:00Z",
+      "resolution_date": "2025-06-10T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 16728.283306
+    },
+    {
+      "slug": "the-phoenician-scheme-opening-weekend-box-office",
+      "title": "'The Phoenician Scheme' Opening Weekend Box Office",
+      "movie_title": "The Phoenician Scheme",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-06-03T15:38:26.521458Z",
+      "end_date": "2025-06-08T00:00:00Z",
+      "resolution_date": "2025-06-08T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 305252.51882
+    },
+    {
+      "slug": "from-the-world-of-john-wick-ballerina-opening-weekend-box-office",
+      "title": "'From the World of John Wick: Ballerina' Opening Weekend Box Office",
+      "movie_title": "From the World of John Wick: Ballerina",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-06-03T15:18:28.716704Z",
+      "end_date": "2025-06-08T00:00:00Z",
+      "resolution_date": "2025-06-08T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 784230.892824
+    },
+    {
+      "slug": "bring-her-back-opening-weekend-box-office",
+      "title": "'Bring Her Back' Opening Weekend Box Office",
+      "movie_title": "Bring Her Back",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-05-28T18:38:26.899112Z",
+      "end_date": "2025-06-02T12:00:00Z",
+      "resolution_date": "2025-06-02T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 136828.168431
+    },
+    {
+      "slug": "karate-kid-legends-opening-weekend-box-office",
+      "title": "'Karate Kid: Legends' Opening Weekend Box Office",
+      "movie_title": "Karate Kid: Legends",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-05-27T15:34:28.536832Z",
+      "end_date": "2025-06-01T12:00:00Z",
+      "resolution_date": "2025-06-01T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 610020.808153
+    },
+    {
+      "slug": "final-destination-bloodlines-opening-weekend-box-office",
+      "title": "\"Final Destination: Bloodlines\" Opening Weekend Box Office",
+      "movie_title": "Final Destination: Bloodlines",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-05-13T19:10:45.217044Z",
+      "end_date": "2025-05-19T12:00:00Z",
+      "resolution_date": "2025-05-19T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 411790.729819
+    },
+    {
+      "slug": "mission-impossible-the-final-reckoning-opening-weekend-box-office",
+      "title": "\"Mission: Impossible - The Final Reckoning\" Opening Weekend Box Office",
+      "movie_title": "Mission: Impossible - The Final Reckoning",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-05-13T19:10:45.164362Z",
+      "end_date": "2025-05-26T12:00:00Z",
+      "resolution_date": "2025-05-26T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 681279.472805
+    },
+    {
+      "slug": "lilo-stitch-opening-weekend-box-office",
+      "title": "\"Lilo & Stitch\" Opening Weekend Box Office",
+      "movie_title": "Lilo & Stitch",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-05-13T19:10:42.66195Z",
+      "end_date": "2025-05-23T12:00:00Z",
+      "resolution_date": "2025-05-23T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 4129199.840726
+    },
+    {
+      "slug": "hurry-up-tomorrow-opening-weekend-box-office",
+      "title": "'Hurry Up Tomorrow' Opening Weekend Box Office",
+      "movie_title": "Hurry Up Tomorrow",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-05-13T19:10:42.655735Z",
+      "end_date": "2025-05-16T12:00:00Z",
+      "resolution_date": "2025-05-16T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 45855.658685
+    },
+    {
+      "slug": "fight-or-flight-opening-weekend-box-office",
+      "title": "\"Fight or Flight\" Opening Weekend Box Office",
+      "movie_title": "Fight or Flight",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-05-07T23:12:27.441046Z",
+      "end_date": "2025-05-12T12:00:00Z",
+      "resolution_date": "2025-05-12T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 195101.909434
+    },
+    {
+      "slug": "shadow-force-opening-weekend-box-office",
+      "title": "\"Shadow Force\" Opening Weekend Box Office",
+      "movie_title": "Shadow Force",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-05-07T23:12:27.361055Z",
+      "end_date": "2025-05-12T12:00:00Z",
+      "resolution_date": "2025-05-12T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 115665.0325
+    },
+    {
+      "slug": "thunderbolts-opening-weekend-box-office",
+      "title": "\"Thunderbolts\" Opening Weekend Box Office",
+      "movie_title": "Thunderbolts",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-04-28T16:32:29.78013Z",
+      "end_date": "2025-05-04T12:00:00Z",
+      "resolution_date": "2025-05-04T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 474957.111039
+    },
+    {
+      "slug": "accountant-2-opening-weekend-box-office",
+      "title": "'Accountant 2' Opening Weekend Box Office",
+      "movie_title": "Accountant 2",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-04-22T00:00:39.742041Z",
+      "end_date": "2025-04-28T12:00:00Z",
+      "resolution_date": "2025-04-28T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 407940.654286
+    },
+    {
+      "slug": "sinners-opening-weekend-box-office-higher-brackets",
+      "title": "'Sinners' Opening Weekend Box Office (Higher Brackets)",
+      "movie_title": "Sinners",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-04-18T00:40:36.843147Z",
+      "end_date": "2025-04-20T12:00:00Z",
+      "resolution_date": "2025-04-20T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 263272.533431
+    },
+    {
+      "slug": "sinners-opening-weekend-box-office",
+      "title": "'Sinners' Opening Weekend Box Office",
+      "movie_title": "Sinners",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-04-15T22:32:39.537021Z",
+      "end_date": "2025-04-21T12:00:00Z",
+      "resolution_date": "2025-04-21T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 189946.189478
+    },
+    {
+      "slug": "the-amateur-opening-weekend-box-office",
+      "title": "'The Amateur' Opening Weekend Box Office",
+      "movie_title": "The Amateur",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-04-08T21:02:40.082175Z",
+      "end_date": "2025-04-14T12:00:00Z",
+      "resolution_date": "2025-04-14T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 43435.912677
+    },
+    {
+      "slug": "king-of-kings-opening-weekend-box-office",
+      "title": "'King of Kings' Opening Weekend Box Office",
+      "movie_title": "King of Kings",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-04-08T21:02:36.291837Z",
+      "end_date": "2025-04-14T12:00:00Z",
+      "resolution_date": "2025-04-14T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 146350.788533
+    },
+    {
+      "slug": "minecraft-opening-weekend-box-office-higher-brackets",
+      "title": "'Minecraft' Opening Weekend Box Office (Higher Brackets)",
+      "movie_title": "Minecraft",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-04-01T15:12:37.8091Z",
+      "end_date": "2025-04-06T12:00:00Z",
+      "resolution_date": "2025-04-06T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 1089319.489781
+    },
+    {
+      "slug": "the-chosen-last-supper-pt-1-opening-weekend-box-office",
+      "title": "'The Chosen: Last Supper - Pt. 1' Opening Weekend Box Office",
+      "movie_title": "The Chosen: Last Supper - Pt. 1",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-24T18:29:54.396551Z",
+      "end_date": "2025-03-31T12:00:00Z",
+      "resolution_date": "2025-03-31T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 137777.070347
+    },
+    {
+      "slug": "a-working-man-opening-weekend-box-office",
+      "title": "'A Working Man' Opening Weekend Box Office",
+      "movie_title": "A Working Man",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-24T18:29:54.369871Z",
+      "end_date": "2025-03-31T12:00:00Z",
+      "resolution_date": "2025-03-31T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 208636.511379
+    },
+    {
+      "slug": "minecraft-opening-weekend-box-office",
+      "title": "'Minecraft' Opening Weekend Box Office",
+      "movie_title": "Minecraft",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-24T17:30:15.199205Z",
+      "end_date": "2025-04-07T12:00:00Z",
+      "resolution_date": "2025-04-07T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 1411087.712219
+    },
+    {
+      "slug": "magazine-dreams-opening-weekend-box-office",
+      "title": "'Magazine Dreams' Opening Weekend Box Office",
+      "movie_title": "Magazine Dreams",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-17T21:16:17.146146Z",
+      "end_date": "2025-03-24T12:00:00Z",
+      "resolution_date": "2025-03-24T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 40238.528499
+    },
+    {
+      "slug": "alto-knights-opening-weekend-box-office",
+      "title": "'Alto Knights' Opening Weekend Box Office",
+      "movie_title": "Alto Knights",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-17T21:16:16.532884Z",
+      "end_date": "2025-03-24T12:00:00Z",
+      "resolution_date": "2025-03-24T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 107498.397573
+    },
+    {
+      "slug": "snow-white-opening-weekend-box-office",
+      "title": "'Snow White' Opening Weekend Box Office",
+      "movie_title": "Snow White",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-14T20:56:00.34868Z",
+      "end_date": "2025-03-24T12:00:00Z",
+      "resolution_date": "2025-03-24T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 842742.73425
+    },
+    {
+      "slug": "black-bag-opening-weekend-box-office",
+      "title": "'Black Bag' Opening Weekend Box Office",
+      "movie_title": "Black Bag",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-10T19:55:23.123491Z",
+      "end_date": "2025-03-17T12:00:00Z",
+      "resolution_date": "2025-03-17T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 161393.395687
+    },
+    {
+      "slug": "novocaine-opening-weekend-box-office",
+      "title": "'Novocaine' Opening Weekend Box Office",
+      "movie_title": "Novocaine",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-10T19:55:23.091508Z",
+      "end_date": "2025-03-17T12:00:00Z",
+      "resolution_date": "2025-03-17T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 261931.266336
+    },
+    {
+      "slug": "opus-opening-weekend-box-office",
+      "title": "'Opus' Opening Weekend Box Office",
+      "movie_title": "Opus",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-10T19:55:22.942095Z",
+      "end_date": "2025-03-17T12:00:00Z",
+      "resolution_date": "2025-03-17T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 280359.583831
+    },
+    {
+      "slug": "rule-breakers-opening-weekend-box-office",
+      "title": "'Rule Breakers' Opening Weekend Box Office",
+      "movie_title": "Rule Breakers",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-03T22:20:33.689899Z",
+      "end_date": "2025-03-10T12:00:00Z",
+      "resolution_date": "2025-03-10T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 540849.100885
+    },
+    {
+      "slug": "mickey-17-opening-weekend-box-office",
+      "title": "'Mickey 17' Opening Weekend Box Office",
+      "movie_title": "Mickey 17",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-03-03T22:20:33.427551Z",
+      "end_date": "2025-03-10T12:00:00Z",
+      "resolution_date": "2025-03-10T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 719876.973752
+    },
+    {
+      "slug": "last-breath-opening-weekend-box-office",
+      "title": "'Last Breath' Opening Weekend Box Office",
+      "movie_title": "Last Breath",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-02-24T20:57:51.499749Z",
+      "end_date": "2025-03-03T12:00:00Z",
+      "resolution_date": "2025-03-03T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 249871.390443
+    },
+    {
+      "slug": "the-monkey-opening-weekend-box-office",
+      "title": "'The Monkey' Opening Weekend Box Office",
+      "movie_title": "The Monkey",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-02-19T17:59:04.633661Z",
+      "end_date": "2025-02-24T12:00:00Z",
+      "resolution_date": "2025-02-24T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 326740.679125
+    },
+    {
+      "slug": "paddington-in-peru-opening-weekend-box-office",
+      "title": "'Paddington in Peru' Opening Weekend Box Office",
+      "movie_title": "Paddington in Peru",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-02-10T22:09:10.612487Z",
+      "end_date": "2025-02-14T12:00:00Z",
+      "resolution_date": "2025-02-14T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 305160.505559
+    },
+    {
+      "slug": "heart-eyes-opening-weekend-box-office",
+      "title": "'Heart Eyes' Opening Weekend Box Office",
+      "movie_title": "Heart Eyes",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-02-04T21:28:39.808724Z",
+      "end_date": "2025-02-10T12:00:00Z",
+      "resolution_date": "2025-02-10T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 358060.543564
+    },
+    {
+      "slug": "love-hurts-opening-weekend-box-office",
+      "title": "'Love Hurts' Opening Weekend Box Office",
+      "movie_title": "Love Hurts",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-02-04T21:28:39.804764Z",
+      "end_date": "2025-02-10T12:00:00Z",
+      "resolution_date": "2025-02-10T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 187076.402767
+    },
+    {
+      "slug": "will-captain-america-opening-weekend-box-office-be-100m",
+      "title": "Will 'Captain America' Opening Weekend Box Office be >$100m?",
+      "movie_title": "Captain America",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-02-03T17:51:45.901299Z",
+      "end_date": "2025-02-17T12:00:00Z",
+      "resolution_date": "2025-02-17T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 144596.836676
+    },
+    {
+      "slug": "companion-opening-weekend-box-office",
+      "title": "'Companion' Opening Weekend Box Office",
+      "movie_title": "Companion",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-01-29T21:57:28.086477Z",
+      "end_date": "2025-02-03T12:00:00Z",
+      "resolution_date": "2025-02-03T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 105344.554558
+    },
+    {
+      "slug": "captain-america-opening-weekend-box-office",
+      "title": "'Captain America' Opening Weekend Box Office",
+      "movie_title": "Captain America",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-01-22T22:27:00.660193Z",
+      "end_date": "2025-02-17T12:00:00Z",
+      "resolution_date": "2025-02-17T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 1782721.347022
+    },
+    {
+      "slug": "dog-man-opening-weekend-box-office",
+      "title": "'Dog Man' Opening Weekend Box Office",
+      "movie_title": "Dog Man",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-01-22T22:09:02.699032Z",
+      "end_date": "2025-02-03T12:00:00Z",
+      "resolution_date": "2025-02-03T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 1817360.267291
+    },
+    {
+      "slug": "flight-risk-opening-weekend-box-office",
+      "title": "'Flight Risk' Opening Weekend Box Office",
+      "movie_title": "Flight Risk",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-01-20T23:07:16.121213Z",
+      "end_date": "2025-01-26T12:00:00Z",
+      "resolution_date": "2025-01-26T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 701174.538727
+    },
+    {
+      "slug": "which-movie-has-best-opening-weekend-in-2025",
+      "title": "Which movie has biggest opening weekend in 2025?",
+      "movie_title": "Which movie has biggest",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-01-14T19:37:25.51351Z",
+      "end_date": "2025-12-31T12:00:00Z",
+      "resolution_date": "2025-12-31T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 19194882.139474
+    },
+    {
+      "slug": "wolf-man-opening-weekend-box-office",
+      "title": "'Wolf Man' Opening Weekend Box Office",
+      "movie_title": "Wolf Man",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-01-13T20:39:29.092568Z",
+      "end_date": "2025-01-20T12:00:00Z",
+      "resolution_date": "2025-01-20T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 456819.058216
+    },
+    {
+      "slug": "den-of-thieves-2-pantera-opening-weekend-box-office",
+      "title": "'Den of Thieves 2: Pantera' Opening Weekend Box Office",
+      "movie_title": "Den of Thieves 2: Pantera",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2025-01-09T17:19:03.829109Z",
+      "end_date": "2025-01-20T12:00:00Z",
+      "resolution_date": "2025-01-20T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 694821.636043
+    },
+    {
+      "slug": "nosferatu-5-day-opening-weekend-box-office",
+      "title": "'Nosferatu' 5-day Opening Weekend Box Office",
+      "movie_title": "Nosferatu' 5-day",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-12-23T16:21:45.909497Z",
+      "end_date": "2024-12-30T12:00:00Z",
+      "resolution_date": "2024-12-30T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 1161032.76666
+    },
+    {
+      "slug": "mufasa-vs-sonic-3-opening-weekend-box-office",
+      "title": "'Mufasa' vs. 'Sonic 3' opening weekend box office?",
+      "movie_title": "Mufasa' vs. 'Sonic 3",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Mufasa",
+        "Sonic"
+      ],
+      "outcome_indices": {
+        "Mufasa": 0,
+        "Sonic": 1
+      },
+      "start_date": "2024-12-10T21:45:24.505745Z",
+      "end_date": "2024-12-23T12:00:00Z",
+      "resolution_date": "2024-12-23T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Sonic",
+      "actual_outcome_index": 1,
+      "total_volume": 777753.608415
+    },
+    {
+      "slug": "mufasa-the-lion-king-opening-weekend-box-office",
+      "title": "'Mufasa: The Lion King' Opening Weekend Box Office",
+      "movie_title": "Mufasa: The Lion King",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-12-10T18:35:22.820376Z",
+      "end_date": "2024-12-23T12:00:00Z",
+      "resolution_date": "2024-12-23T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 727278.053697
+    },
+    {
+      "slug": "sonic-3-opening-weekend-box-office",
+      "title": "'Sonic 3' Opening Weekend Box Office",
+      "movie_title": "Sonic 3",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-12-10T18:31:24.32208Z",
+      "end_date": "2024-12-23T12:00:00Z",
+      "resolution_date": "2024-12-23T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 1841800.186538996
+    },
+    {
+      "slug": "kraven-the-hunter-opening-weekend-box-office",
+      "title": "'Kraven the Hunter' Opening Weekend Box Office",
+      "movie_title": "Kraven the Hunter",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-12-02T23:17:24.186721Z",
+      "end_date": "2024-12-16T12:00:00Z",
+      "resolution_date": "2024-12-16T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 564234.512667
+    },
+    {
+      "slug": "will-wicked-opening-weekend-gross-more-than-twice-gladiator-2",
+      "title": "'Wicked' grosses 2x more than 'Gladiator 2' on opening weekend?",
+      "movie_title": "Wicked",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-11-21T23:17:03.09299Z",
+      "end_date": "2024-11-25T12:00:00Z",
+      "resolution_date": "2024-11-25T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 55113.785056
+    },
+    {
+      "slug": "red-one-opening-weekend-box-office",
+      "title": "'Red One' Opening Weekend Box Office",
+      "movie_title": "Red One",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-11-13T00:27:10.183134Z",
+      "end_date": "2024-11-18T12:00:00Z",
+      "resolution_date": "2024-11-18T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 558739.88845
+    },
+    {
+      "slug": "gladiator-ii-opening-weekend-box-office",
+      "title": "'Gladiator II' Opening Weekend Box Office",
+      "movie_title": "Gladiator II",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-11-12T19:53:13.405378Z",
+      "end_date": "2024-11-22T12:00:00Z",
+      "resolution_date": "2024-11-22T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 353566.538473
+    },
+    {
+      "slug": "moana-2-5-day-opening-weekend-box-office",
+      "title": "'Moana 2' 5-day Opening Weekend Box Office",
+      "movie_title": "Moana 2' 5-day",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-11-12T19:25:16.212815Z",
+      "end_date": "2024-12-02T12:00:00Z",
+      "resolution_date": "2024-12-02T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 4439003.148608
+    },
+    {
+      "slug": "wicked-opening-weekend-box-office",
+      "title": "'Wicked' Opening Weekend Box Office",
+      "movie_title": "Wicked",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-10-28T18:05:04.243766Z",
+      "end_date": "2024-11-22T12:00:00Z",
+      "resolution_date": "2024-11-22T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 2112786.719539
+    },
+    {
+      "slug": "venom-the-last-dance-opening-weekend-box-office",
+      "title": "'Venom: The Last Dance' Opening Weekend Box Office",
+      "movie_title": "Venom: The Last Dance",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-10-21T21:43:21.884747Z",
+      "end_date": "2024-10-28T12:00:00Z",
+      "resolution_date": "2024-10-28T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 1577905.817655
+    },
+    {
+      "slug": "smile-2-opening-weekend-box-office",
+      "title": "'Smile 2' Opening Weekend Box Office",
+      "movie_title": "Smile 2",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-10-16T18:10:56.749761Z",
+      "end_date": "2024-10-21T12:00:00Z",
+      "resolution_date": "2024-10-21T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 633300.156655
+    },
+    {
+      "slug": "terrifier-3-opening-weekend-box-office",
+      "title": "'Terrifier 3' Opening Weekend Box Office",
+      "movie_title": "Terrifier 3",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-10-08T22:26:52.324855Z",
+      "end_date": "2024-10-14T12:00:00Z",
+      "resolution_date": "2024-10-14T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 991367.146962
+    },
+    {
+      "slug": "joker-folie-deux-opening-weekend-box-office-cont",
+      "title": "'Joker: Folie à Deux' Opening Weekend Box Office Cont.",
+      "movie_title": "Joker: Folie à Deux",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-09-30T17:00:48.10277Z",
+      "end_date": "2024-10-07T12:00:00Z",
+      "resolution_date": "2024-10-07T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 2582957.844915
+    },
+    {
+      "slug": "the-wild-robot-opening-weekend-box-office",
+      "title": "'The Wild Robot' Opening Weekend Box Office",
+      "movie_title": "The Wild Robot",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-09-23T19:02:53.892986Z",
+      "end_date": "2024-09-30T12:00:00Z",
+      "resolution_date": "2024-09-30T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 467187.611492
+    },
+    {
+      "slug": "transformers-one-opening-weekend-box-office",
+      "title": "'Transformers One' Opening Weekend Box Office",
+      "movie_title": "Transformers One",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-09-16T22:00:52.070976Z",
+      "end_date": "2024-09-23T12:00:00Z",
+      "resolution_date": "2024-09-23T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 920144.383939
+    },
+    {
+      "slug": "will-speak-no-evil-gross-more-than-13m-opening-weekend",
+      "title": "'Speak No Evil' grosses >$13m opening weekend?",
+      "movie_title": "Speak No Evil",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-09-12T18:11:15.791025Z",
+      "end_date": "2024-09-13T12:00:00Z",
+      "resolution_date": "2024-09-13T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 21896.105017
+    },
+    {
+      "slug": "joker-folie-a-deux-opening-weekend-box-office",
+      "title": "'Joker: Folie à Deux' Opening Weekend Box Office",
+      "movie_title": "Joker: Folie à Deux",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-09-09T22:35:12.75799Z",
+      "end_date": "2024-10-07T12:00:00Z",
+      "resolution_date": "2024-10-07T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 4737012.937294
+    },
+    {
+      "slug": "beetlejuice-beetlejuice-opening-weekend-box-office",
+      "title": "'Beetlejuice Beetlejuice' Opening Weekend Box Office",
+      "movie_title": "Beetlejuice Beetlejuice",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-08-20T15:19:08.641816Z",
+      "end_date": "2024-09-09T12:00:00Z",
+      "resolution_date": "2024-09-09T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 2243893.228822
+    },
+    {
+      "slug": "alien-romulus-opening-weekend-box-office",
+      "title": "'Alien: Romulus' Opening Weekend Box Office",
+      "movie_title": "Alien: Romulus",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-08-15T18:45:00.346472Z",
+      "end_date": "2024-08-19T12:00:00Z",
+      "resolution_date": "2024-08-19T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 224960.28931
+    },
+    {
+      "slug": "it-ends-with-us-opening-weekend",
+      "title": "'It Ends with Us' Opening Weekend",
+      "movie_title": "It Ends with Us",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-08-07T16:48:53.560272Z",
+      "end_date": "2024-08-12T12:00:00Z",
+      "resolution_date": "2024-08-12T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 891618.110886
+    },
+    {
+      "slug": "will-trap-gross-more-than-20m-opening-weekend",
+      "title": "Will 'Trap' gross more than $20m opening weekend?",
+      "movie_title": "Trap",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-08-01T15:51:05.918382Z",
+      "end_date": "2024-08-05T12:00:00Z",
+      "resolution_date": "2024-08-05T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 8904.105038
+    },
+    {
+      "slug": "twisters-opening-weekend-box-office",
+      "title": "'Twisters' Opening Weekend Box Office",
+      "movie_title": "Twisters",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-07-15T17:10:51.854439Z",
+      "end_date": "2024-07-22T12:00:00Z",
+      "resolution_date": "2024-07-22T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 75079.214071
+    },
+    {
+      "slug": "will-deadpool-wolverine-gross-more-than-200m-opening-weekend",
+      "title": "Deadpool & Wolverine' over $200m opening weekend?",
+      "movie_title": "Deadpool & Wolverine",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-07-08T18:45:52.421298Z",
+      "end_date": "2024-07-28T12:00:00Z",
+      "resolution_date": "2024-07-28T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 240726.582745
+    },
+    {
+      "slug": "despicable-me-4-5-day-opening-weekend",
+      "title": "'Despicable Me 4' 5-day opening weekend",
+      "movie_title": "Despicable Me 4' 5-day",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-07-02T16:05:50.662354Z",
+      "end_date": "2024-07-08T12:00:00Z",
+      "resolution_date": "2024-07-08T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 86246.51132
+    },
+    {
+      "slug": "a-quiet-place-day-one-opening-weekend-box-office",
+      "title": "'A Quiet Place: Day One' Opening Weekend Box Office",
+      "movie_title": "A Quiet Place: Day One",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-06-25T21:31:16.606686Z",
+      "end_date": "2024-07-01T12:00:00Z",
+      "resolution_date": "2024-07-01T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 19522.689363
+    },
+    {
+      "slug": "inside-out-2-opening-weekend-box-office",
+      "title": "'Inside Out 2' Opening Weekend Box Office",
+      "movie_title": "Inside Out 2",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-06-10T16:41:20.2926Z",
+      "end_date": "2024-06-17T12:00:00Z",
+      "resolution_date": "2024-06-17T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 141562.629589
+    },
+    {
+      "slug": "bad-boys-ride-or-die-opening-weekend-box-office",
+      "title": "'Bad Boys: Ride or Die' Opening Weekend Box Office",
+      "movie_title": "Bad Boys: Ride or Die",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-06-04T16:11:21.394524Z",
+      "end_date": "2024-06-07T12:00:00Z",
+      "resolution_date": "2024-06-07T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 56019.307757
+    },
+    {
+      "slug": "the-garfield-movie-opening-weekend-box-office",
+      "title": "'The Garfield Movie' Opening Weekend Box Office",
+      "movie_title": "The Garfield Movie",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-05-22T18:49:20.176999Z",
+      "end_date": "2024-05-27T12:00:00Z",
+      "resolution_date": "2024-05-27T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 48327.749563
+    },
+    {
+      "slug": "furiosa-a-mad-max-saga-opening-weekend-box-office",
+      "title": "'Furiosa: A Mad Max Saga' Opening Weekend Box Office",
+      "movie_title": "Furiosa: A Mad Max Saga",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-05-21T19:39:16.905076Z",
+      "end_date": "2024-05-27T12:00:00Z",
+      "resolution_date": "2024-05-27T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 93115.718183
+    },
+    {
+      "slug": "if-opening-weekend-box-office",
+      "title": "'If' Opening Weekend Box Office",
+      "movie_title": "If",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-05-13T21:24:19.54096Z",
+      "end_date": "2024-05-20T12:00:00Z",
+      "resolution_date": "2024-05-20T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 56083.142229
+    },
+    {
+      "slug": "kingdom-of-the-planet-of-the-apes-opening-weekend-box-office",
+      "title": "'Kingdom of the Planet of the Apes' Opening Weekend",
+      "movie_title": "Kingdom of the Planet of the Apes",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-05-07T18:11:05.902033Z",
+      "end_date": "2024-05-12T12:00:00Z",
+      "resolution_date": "2024-05-12T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 186583.028796
+    },
+    {
+      "slug": "the-fall-guy-opening-weekend-box-office",
+      "title": "'The Fall Guy' Opening Weekend Box Office",
+      "movie_title": "The Fall Guy",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-04-29T22:15:48.637751Z",
+      "end_date": "2024-05-06T12:00:00Z",
+      "resolution_date": "2024-05-06T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 110324.72238
+    },
+    {
+      "slug": "challengers-opening-weekend-box-office",
+      "title": "'Challengers' Opening Weekend Box Office",
+      "movie_title": "Challengers",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-04-23T20:30:41.81766Z",
+      "end_date": "2024-04-29T12:00:00Z",
+      "resolution_date": "2024-04-29T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 37653.185831
+    },
+    {
+      "slug": "abigail-over-15m-opening-weekend",
+      "title": "'Abigail' over $15m opening weekend?",
+      "movie_title": "Abigail",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-04-18T16:15:22.723765Z",
+      "end_date": "2024-04-22T12:00:00Z",
+      "resolution_date": "2024-04-22T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 20057.105421
+    },
+    {
+      "slug": "deadpool-and-wolverine-opening-weekend-box-office",
+      "title": "'Deadpool & Wolverine' Opening Weekend Box Office",
+      "movie_title": "Deadpool & Wolverine",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-04-15T22:50:09.721595Z",
+      "end_date": "2024-07-28T12:00:00Z",
+      "resolution_date": "2024-07-28T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 899958.970326
+    },
+    {
+      "slug": "godzilla-x-kong-the-new-empire-over-80m-opening-weekend",
+      "title": "'Godzilla x Kong' over $80m opening weekend?",
+      "movie_title": "Godzilla x Kong",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-03-29T15:44:43.800098Z",
+      "end_date": "2024-03-31T12:00:00Z",
+      "resolution_date": "2024-03-31T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 46776.364888
+    },
+    {
+      "slug": "godzilla-x-kong-the-new-empire",
+      "title": "'Godzilla x Kong: The New Empire' Opening Weekend Box Office",
+      "movie_title": "Godzilla x Kong: The New Empire",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-03-25T14:59:13.737206Z",
+      "end_date": "2024-03-31T12:00:00Z",
+      "resolution_date": "2024-03-31T12:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 77279.243913
+    },
+    {
+      "slug": "arthur-the-king-over-15m-opening-weekend",
+      "title": "'Arthur the King' over $15m opening weekend?",
+      "movie_title": "Arthur the King",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2024-03-12T23:27:51.043798Z",
+      "end_date": "2024-03-18T07:00:00Z",
+      "resolution_date": "2024-03-18T07:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 6841.999556
+    },
+    {
+      "slug": "will-beast-or-dragon-ball-super-super-hero-gross-more-on-opening-weekend",
+      "title": "Will Beast or Dragon Ball Super: Super Hero gross more on opening weekend?",
+      "movie_title": "Beast or Dragon Ball Super: Super Hero",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Beast",
+        "Dragon Ball"
+      ],
+      "outcome_indices": {
+        "Beast": 0,
+        "Dragon Ball": 1
+      },
+      "start_date": "2022-08-16T00:00:00Z",
+      "end_date": "2022-08-21T00:00:00Z",
+      "resolution_date": "2022-08-21T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Dragon Ball",
+      "actual_outcome_index": 1,
+      "total_volume": 1979.97
+    },
+    {
+      "slug": "will-minions-the-rise-of-gru-gross-more-than-75-million-domestically-on-its-opening-weekend",
+      "title": "Will 'Minions: The Rise of Gru' gross more than $75 million domestically on its opening weekend?",
+      "movie_title": "Minions: The Rise of Gru",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2022-06-28T00:00:00Z",
+      "end_date": "2022-07-05T00:00:00Z",
+      "resolution_date": "2022-07-05T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 7955.04
+    },
+    {
+      "slug": "will-lightyear-gross-more-than-90-million-domestically-in-its-opening-weekend",
+      "title": "Will 'Lightyear' gross more than $90 million domestically on its opening weekend?",
+      "movie_title": "Lightyear",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2022-06-14T00:00:00Z",
+      "end_date": "2022-06-20T00:00:00Z",
+      "resolution_date": "2022-06-20T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 8676.66
+    },
+    {
+      "slug": "how-much-will-doctor-strange-in-the-multiverse-of-madness-gross-on-its-opening-weekend-in-the-usa",
+      "title": "‘Doctor Strange in the Multiverse of Madness’ opening weekend box office in the USA?",
+      "movie_title": "‘Doctor Strange in the Multiverse of Madness’",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2022-04-19T00:00:00Z",
+      "end_date": "2022-05-09T00:00:00Z",
+      "resolution_date": "2022-05-09T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 76397.61
+    },
+    {
+      "slug": "will-fantastic-beasts-the-secrets-of-dumbledore-gross-53-million-or-more-on-opening-weekend-in-the-united-states",
+      "title": "Will 'Fantastic Beasts: The Secrets of Dumbledore' gross $53 million or more on opening weekend in the United States?",
+      "movie_title": "Fantastic Beasts: The Secrets of Dumbledore",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2022-04-12T00:00:00Z",
+      "end_date": "2022-04-18T00:00:00Z",
+      "resolution_date": "2022-04-18T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 19220.74
+    },
+    {
+      "slug": "will-sonic-the-hedgehog-2-gross-50-million-or-more-on-opening-weekend-in-the-usa",
+      "title": "Will 'Sonic the Hedgehog 2' gross $50 million or more on opening weekend in the USA?",
+      "movie_title": "Sonic the Hedgehog 2",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2022-04-06T00:00:00Z",
+      "end_date": "2022-04-11T00:00:00Z",
+      "resolution_date": "2022-04-11T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 12937.51
+    },
+    {
+      "slug": "will-morbius-gross-50-million-or-more-on-the-opening-weekend-in-the-usa",
+      "title": "Will 'Morbius' gross $50 million or more on opening weekend in the USA?",
+      "movie_title": "Morbius",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2022-03-17T00:00:00Z",
+      "end_date": "2022-04-04T00:00:00Z",
+      "resolution_date": "2022-04-04T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 40414.47
+    },
+    {
+      "slug": "batman-2022-opening-weekend-boxoffice",
+      "title": "How much will 'The Batman' gross on the opening weekend in the USA?",
+      "movie_title": "How much will 'The Batman",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2022-01-20T00:00:00Z",
+      "end_date": "2022-03-07T00:00:00Z",
+      "resolution_date": "2022-03-07T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 133123.52
+    },
+    {
+      "slug": "jackass2022-opening-weekend-gross",
+      "title": "How much will 'Jackass Forever' gross domestically on the opening weekend?",
+      "movie_title": "How much will 'Jackass Forever",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2022-01-19T00:00:00Z",
+      "end_date": "2022-02-07T00:00:00Z",
+      "resolution_date": "2022-02-07T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 5120.92
+    },
+    {
+      "slug": "how-much-will-scream-2022-gross-domestically-on-opening-weekend",
+      "title": "How much will “Scream” (2022) gross domestically on opening weekend?",
+      "movie_title": "How much will “Scream” (2022)",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Long",
+        "Short"
+      ],
+      "outcome_indices": {
+        "Long": 0,
+        "Short": 1
+      },
+      "start_date": "2022-01-15T00:00:00Z",
+      "end_date": "2022-01-17T00:00:00Z",
+      "resolution_date": "2022-01-17T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": null,
+      "actual_outcome_index": null,
+      "total_volume": 248.4
+    },
+    {
+      "slug": "how-much-will-dune-gross-domestically-on-opening-weekend",
+      "title": "How much will “Dune” gross domestically on opening weekend?",
+      "movie_title": "How much will “Dune”",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Long",
+        "Short"
+      ],
+      "outcome_indices": {
+        "Long": 0,
+        "Short": 1
+      },
+      "start_date": "2021-10-20T00:00:00Z",
+      "end_date": "2021-10-25T00:00:00Z",
+      "resolution_date": "2021-10-25T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": null,
+      "actual_outcome_index": null,
+      "total_volume": 14133.26
+    },
+    {
+      "slug": "which-movie-will-gross-more-domestically-on-opening-weekend-venom-2-or-no-time-to-die",
+      "title": "Which movie will gross more domestically on opening weekend: Venom 2 or No Time to Die?",
+      "movie_title": "Which movie will",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Venom 2",
+        "No Time to Die"
+      ],
+      "outcome_indices": {
+        "No Time to Die": 0,
+        "Venom 2": 1
+      },
+      "start_date": "2021-10-02T00:00:00Z",
+      "end_date": "2021-10-11T00:00:00Z",
+      "resolution_date": "2021-10-11T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Venom 2",
+      "actual_outcome_index": 1,
+      "total_volume": 25552.31
+    },
+    {
+      "slug": "will-venom-let-there-be-carnage-gross-between-64m-and-72m-domestically-on-opening-weekend",
+      "title": "Will Venom: Let There Be Carnage gross between $64M and $72M domestically on opening weekend? ",
+      "movie_title": "Venom: Let There Be Carnage",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-10-01T00:00:00Z",
+      "end_date": "2021-10-04T00:00:00Z",
+      "resolution_date": "2021-10-04T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 10295.59
+    },
+    {
+      "slug": "will-shang-chi-gross-more-than-52m-domestically-on-opening-weekend",
+      "title": "Will Shang-Chi gross more than $52M domestically on opening weekend?",
+      "movie_title": "Shang-Chi",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-09-03T00:00:00Z",
+      "end_date": "2021-09-06T00:00:00Z",
+      "resolution_date": "2021-09-06T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 6274.36
+    },
+    {
+      "slug": "will-candyman-gross-more-than-19m-domestically-on-opening-weekend",
+      "title": "Will Candyman gross more than $19M domestically on opening weekend?",
+      "movie_title": "Candyman",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-08-27T00:00:00Z",
+      "end_date": "2021-08-30T00:00:00Z",
+      "resolution_date": "2021-08-30T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 6522.26
+    },
+    {
+      "slug": "will-paw-patrol-the-movie-and-the-protege-have-a-combined-domestic-opening-weekend-gross-of-over-17m",
+      "title": "Will PAW Patrol: The Movie and The Protege have a combined domestic opening weekend gross of over 17M?",
+      "movie_title": "PAW Patrol: The Movie and The Protege have a combined domestic",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-08-20T00:00:00Z",
+      "end_date": "2021-08-23T00:00:00Z",
+      "resolution_date": "2021-08-23T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 13258.21
+    },
+    {
+      "slug": "will-free-guy-gross-more-than-20m-domestically-on-opening-weekend",
+      "title": "Will Free Guy gross more than $20M domestically on opening weekend?",
+      "movie_title": "Free Guy",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-08-13T00:00:00Z",
+      "end_date": "2021-08-17T00:00:00Z",
+      "resolution_date": "2021-08-17T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 4619.67
+    },
+    {
+      "slug": "which-film-will-gross-more-in-their-domestic-box-office-releases-dune-or-shang-chi",
+      "title": "Which film will gross more in their domestic box office releases: Dune or Shang-Chi? ",
+      "movie_title": "Which film will",
+      "market_type": "total_domestic",
+      "outcomes": [
+        "Dune",
+        "Shang-Chi"
+      ],
+      "outcome_indices": {
+        "Dune": 0,
+        "Shang-Chi": 1
+      },
+      "start_date": "2021-08-13T00:00:00Z",
+      "end_date": "2021-12-21T00:00:00Z",
+      "resolution_date": "2021-12-21T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Shang-Chi",
+      "actual_outcome_index": 1,
+      "total_volume": 36555.79
+    },
+    {
+      "slug": "will-the-suicide-squad-gross-more-than-375m-domestically-on-opening-weekend",
+      "title": "Will “The Suicide Squad” gross more than $37.5M domestically on opening weekend?",
+      "movie_title": "“The Suicide Squad”",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-08-05T00:00:00Z",
+      "end_date": "2021-08-10T00:00:00Z",
+      "resolution_date": "2021-08-10T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 13245.76
+    },
+    {
+      "slug": "will-jungle-cruise-gross-more-than-30m-domestically-on-opening-weekend",
+      "title": "Will Jungle Cruise gross more than $30M domestically on opening weekend?",
+      "movie_title": "Jungle Cruise",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-07-30T00:00:00Z",
+      "end_date": "2021-08-03T00:00:00Z",
+      "resolution_date": "2021-08-03T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 13677.36
+    },
+    {
+      "slug": "will-snake-eyes-or-old-gross-more-domestically-opening-weekend",
+      "title": "Will Snake Eyes or Old gross more domestically opening weekend?",
+      "movie_title": "Snake Eyes or Old",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Snake Eyes",
+        "Old"
+      ],
+      "outcome_indices": {
+        "Snake Eyes": 0,
+        "Old": 1
+      },
+      "start_date": "2021-07-23T00:00:00Z",
+      "end_date": "2021-07-27T00:00:00Z",
+      "resolution_date": "2021-07-27T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Old",
+      "actual_outcome_index": 1,
+      "total_volume": 4507.53
+    },
+    {
+      "slug": "will-black-widow-gross-more-than-87pt5m-domestically-on-opening-weekend",
+      "title": "Will Black Widow gross more than $87.5M domestically on opening weekend?",
+      "movie_title": "Black Widow",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-07-09T00:00:00Z",
+      "end_date": "2021-07-13T00:00:00Z",
+      "resolution_date": "2021-07-13T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": null,
+      "actual_outcome_index": null,
+      "total_volume": 42663.14
+    },
+    {
+      "slug": "will-f9-gross-more-than-62m-domestically-on-opening-weekend",
+      "title": "Will F9 gross more than $62M domestically on opening weekend?",
+      "movie_title": "F9",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-06-23T00:00:00Z",
+      "end_date": "2021-06-29T00:00:00Z",
+      "resolution_date": "2021-06-29T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Yes",
+      "actual_outcome_index": 0,
+      "total_volume": 7288.34
+    },
+    {
+      "slug": "how-much-will-in-the-heights-gross-domestically-on-opening-weekend",
+      "title": "How much will “In the Heights” gross domestically on opening weekend?",
+      "movie_title": "How much will “In the Heights”",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Under $22M",
+        "$22M-$29M",
+        "Over $29M"
+      ],
+      "outcome_indices": {
+        "Under $22M": 0,
+        "$22M-$29M": 1,
+        "Over $29M": 2
+      },
+      "start_date": "2021-06-09T00:00:00Z",
+      "end_date": "2021-06-15T00:00:00Z",
+      "resolution_date": "2021-06-15T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "Under $22M",
+      "actual_outcome_index": 0,
+      "total_volume": 8837.75
+    },
+    {
+      "slug": "will-the-conjuring-the-devil-made-me-do-it-gross-more-than-25m-domestically-on-opening-weekend",
+      "title": "Will The Conjuring: The Devil Made Me Do It gross more than $25M domestically on opening weekend?",
+      "movie_title": "The Conjuring: The Devil Made Me Do It",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-06-03T00:00:00Z",
+      "end_date": "2021-06-08T00:00:00Z",
+      "resolution_date": "2021-06-08T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 14088.0
+    },
+    {
+      "slug": "will-a-quiet-place-part-ii-gross-more-domestically-on-opening-weekend-than-a-quiet-place-part-i",
+      "title": "Will A Quiet Place Part II gross more domestically on opening weekend than A Quiet Place Part I? ",
+      "movie_title": "A Quiet Place Part II",
+      "market_type": "opening_weekend",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "outcome_indices": {
+        "Yes": 0,
+        "No": 1
+      },
+      "start_date": "2021-05-18T00:00:00Z",
+      "end_date": "2021-06-01T00:00:00Z",
+      "resolution_date": "2021-06-01T00:00:00Z",
+      "is_resolved": true,
+      "actual_outcome": "No",
+      "actual_outcome_index": 1,
+      "total_volume": 49262.81
+    }
+  ]
+}
